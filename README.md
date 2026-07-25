@@ -1,7 +1,5 @@
-# calculadora de comissao
+# calculadora básica
 
-Aula: 02
+Aula: 02.1
 Data: 25/07/2026
 Autor: Erivelton
-
-# aula02.1-calculadora-basica-2026
